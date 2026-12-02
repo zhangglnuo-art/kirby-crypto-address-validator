@@ -1,0 +1,40 @@
+{
+  "name": "allswap/kirby-crypto-address-validator",
+  "description": "Kirby CMS plugin for validating cryptocurrency wallet address syntax, deterministic checksums, mandatory memo tags, and address poisoning across 12 blockchains.",
+  "type": "kirby-plugin",
+  "license": "MIT",
+  "homepage": "https://allswap.io/tools/address-validator",
+  "keywords": [
+    "kirby",
+    "kirby-cms",
+    "kirby-plugin",
+    "crypto",
+    "blockchain",
+    "address-validator",
+    "security"
+  ],
+  "authors": [
+    {
+      "name": "AllSwap Security Labs",
+      "email": "zhangglnuo@gmail.com",
+      "homepage": "https://allswap.io"
+    }
+  ],
+  "support": {
+    "docs": "https://allswap.io/docs",
+    "issues": "https://github.com/zhangglnuo-art/kirby-crypto-address-validator/issues",
+    "source": "https://github.com/zhangglnuo-art/kirby-crypto-address-validator"
+  },
+  "require": {
+    "php": ">=7.4",
+    "getkirby/composer-installer": "^1.1 || ^1.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "AllSwap\\KirbyAddressValidator\\": "src/"
+    }
+  },
+  "extra": {
+    "kirby-cms-path": false
+  }
+}

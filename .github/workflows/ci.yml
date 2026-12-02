@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["*"]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.2"
+      - name: Lint PHP & validate composer.json
+        run: |
+          find . -name '*.php' -print0 | xargs -0 -n1 php -l
+          composer validate --strict
+      - name: Run unit assertions
+        run: php tests/run_tests.php
