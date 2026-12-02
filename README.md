@@ -7,7 +7,7 @@ Try the interactive browser tool and protocol documentation at [AllSwap Address 
 ## Installation
 
 ```bash
-composer require allswap/kirby-crypto-address-validator
+composer require zhangglnuo-art/kirby-crypto-address-validator
 ```
 
 ## Usage
